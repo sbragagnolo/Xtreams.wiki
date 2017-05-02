@@ -6,7 +6,9 @@ This package provides cryptographic transform streams for hashing and encryption
 
 These capabilities are provided by the SecureRandomReadStream. The usage is very simple. 
 ```
-| random | random := SecureRandom reading. [ random read: 100 ] ensure: [ random close ]
+| random | 
+random := SecureRandom reading. 
+[ random read: 100 ] ensure: [ random close ]
 ```
 
 ### Hashing / Digests
